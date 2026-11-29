@@ -331,8 +331,8 @@ wheels = [
 
 [[package]]
 name = "competitive-verifier"
-version = "4.4.0"
-source = { git = "https://github.com/NotLeonian/competitive-verifier?rev=632cf0b3f9b4903d642f7f17e8296890ffc1c75f#632cf0b3f9b4903d642f7f17e8296890ffc1c75f" }
+version = "4.4.1"
+source = { git = "https://github.com/NotLeonian/competitive-verifier?rev=bb581c97aa73f48f1b986281eaa329cb41991fa4#bb581c97aa73f48f1b986281eaa329cb41991fa4" }
 dependencies = [
     { name = "appdirs" },
     { name = "charset-normalizer" },
@@ -524,7 +524,7 @@ wheels = [
 
 [[package]]
 name = "nichelibrary"
-version = "1.2.0"
+version = "1.2.1"
 source = { virtual = "." }
 
 [package.dev-dependencies]
@@ -547,7 +547,7 @@ dev = [
     { name = "clang-tidy", specifier = ">=20,<21" },
     { name = "clangd", specifier = ">=20,<21" },
     { name = "clangd-tidy", specifier = ">=1.1.1" },
-    { name = "competitive-verifier", git = "https://github.com/NotLeonian/competitive-verifier?rev=632cf0b3f9b4903d642f7f17e8296890ffc1c75f" },
+    { name = "competitive-verifier", git = "https://github.com/NotLeonian/competitive-verifier?rev=bb581c97aa73f48f1b986281eaa329cb41991fa4" },
     { name = "mypy", specifier = ">=2.3.0" },
     { name = "pyright", specifier = ">=1.1.411" },
     { name = "ruff", specifier = ">=0.15.12" },
