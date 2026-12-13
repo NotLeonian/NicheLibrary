@@ -1,6 +1,6 @@
 [project]
 name = "nichelibrary"
-version = "1.2.2"
+version = "1.2.3"
 description = "C++ library for competitive programming"
 readme = "README.md"
 requires-python = ">=3.13"
@@ -31,4 +31,4 @@ quote-style = "preserve"
 extend-select = ["I"]
 
 [tool.uv.sources]
-competitive-verifier = { git = "https://github.com/NotLeonian/competitive-verifier", rev = "124edfa20c58d59ad699f76ca2ac492563895a41" }
+competitive-verifier = { git = "https://github.com/NotLeonian/competitive-verifier", rev = "c834dd2f24cd46bd63afffd8479e2f6750206a19" }
