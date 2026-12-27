@@ -39,3 +39,7 @@ indent_style = tab
 # YAML
 [*.{yml,yaml}]
 indent_size = 2
+
+# clang-format (YAML)
+[.clang-format]
+indent_size = 2
